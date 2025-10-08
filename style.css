@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap');
+/*fuente: "BBH sans bogle" para los titulos */
+
+ @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+ /*fuente: "oswald" para parrafos*/
+
+body
+{
+    margin: 0%;
+    background: url(fondobody1.webp) repeat center top;
+    display: flex;
+    height: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.divprincipal
+{
+    background: rgba(255, 255, 255, 0.1);
+
+    width: 70%;  /*ancho de la caja principal*/
+
+    flex-direction: column; /*los elementos se ven en cascada*/
+
+    backdrop-filter: blur(15px);
+
+    -webkit-backdrop-filter: blur(15px); /* compatibilidad con Safari */
+
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.4); /* sombra para resaltar el contenedor */
+
+    display: flex;
+    color: whitesmoke;
+    align-items: center;
+    text-align: center;
+    margin: 10%;
+    border-radius: 5%;
+    padding: 5%;
+
+    border: 1px solid rgba(255, 255, 255, 0.3); /*borde */
+}
+
+.sectionprincipal
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+
+.titulo
+{
+    display: flex;
+    color: rgb(255, 255, 255);
+    font-size: 55px;
+    font-family: "BBH sans bogle";
+    text-shadow: 1px 1px 4px rgb(1, 73, 13);
+    letter-spacing: 2px;
+
+}
+
+.parrafobiografia
+{
+    font-size: 30px;
+    font-family: "oswald";
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 4px rgb(0, 0, 0);
+    max-width: 800px;
+    margin-bottom: 200px;
+    padding: auto;
+    background-color: black;
+}
+
+
+
+.reproductor
+{
+    width: 700px;
+    margin: 50px;
+}
+
+
+
+
+.parrafosobremi
+{
+    font-size: 30px;
+    font-family: "oswald";
+    max-width: 600px;
+    margin-bottom: 100px;
+    padding: auto;
+    background-color: black;
+
+
+}
+
+#foto
+{
+    border-radius:  10%;
+    width: 650px;
+    margin-bottom: 100px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.747) 
+
+}
+
+.sectionalbum
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;  /* controla cuánto espacio hay entre ellos sin necesidad de usar márgenes */
+    font-size: 40px;
+    margin-bottom: 200px;
+
+
+}
+
+.caratula
+{
+    height: 400px;
+    width: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /*hace la animación suave */
+    cursor: pointer; /*cambia el puntero a una mano*/
+}
+
+.caratula:hover
+{
+    transform: scale(1.05); /* aumenta un poco el tamaño */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5) /*agrega una sombra al borde*/
+}
+
+.caratula:active  /*:active se activa mientras haces clic (cuando el botón del mouse está presionado). */
+{
+    transform: scale(0.97); /*transform: scale(0.97); hace que la imagen se reduzca
+    simulando que se “hundió” */ 
+}
+
+.creditos
+{
+    background-color: rgba(0, 0, 0, 0.425);
+    color: white;
+    font-family: "oswald";
+    font-size: 15px;
+    padding: 20px 10px;               
+}
+
+.creditos a
+{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+
+}
+
+
